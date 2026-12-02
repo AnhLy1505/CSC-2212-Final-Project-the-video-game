@@ -1,0 +1,13 @@
+#BlueJ class context
+#Sun Nov 29 22:17:01 EST 2026
+comment0.target=Player
+comment1.params=n score
+comment1.target=Player(java.lang.String, int)
+comment2.target=java.lang.String getName()
+comment3.target=int getScore()
+comment4.params=n
+comment4.target=void setName(java.lang.String)
+comment5.params=s
+comment5.target=void setScore(int)
+comment6.target=java.lang.String toString()
+numComments=7

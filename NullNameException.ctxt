@@ -1,0 +1,6 @@
+#BlueJ class context
+#Fri Nov 20 13:24:53 EST 2026
+comment0.target=NullNameException
+comment1.params=err
+comment1.target=NullNameException(java.lang.String)
+numComments=2

@@ -1,0 +1,22 @@
+#BlueJ class context
+#Tue Dec 01 23:19:02 EST 2026
+comment0.target=SylasExe
+comment1.params=valid
+comment1.target=void throwNullName(boolean)
+comment10.target=javafx.scene.layout.Pane overPane()
+comment11.params=stage
+comment11.target=void start(javafx.stage.Stage)
+comment2.target=javafx.scene.Scene mainScene()
+comment3.params=time
+comment3.target=void handle(long)
+comment4.params=time
+comment4.target=void handle(long)
+comment5.params=time
+comment5.target=void handle(long)
+comment6.params=time
+comment6.target=void handle(long)
+comment7.params=time
+comment7.target=void handle(long)
+comment8.target=void run()
+comment9.target=void run()
+numComments=12

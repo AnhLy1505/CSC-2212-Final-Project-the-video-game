@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 01 18:57:08 EST 2026
+comment0.target=Shuriken
+comment1.params=s
+comment1.target=Shuriken(java.lang.String)
+comment2.target=javafx.scene.image.ImageView getEnemyView()
+numComments=3

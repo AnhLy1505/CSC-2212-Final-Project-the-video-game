@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 01 18:54:00 EST 2026
+comment0.target=Enemy
+comment1.params=s
+comment1.target=Enemy(java.lang.String)
+comment2.target=javafx.scene.image.ImageView getEnemyView()
+numComments=3
